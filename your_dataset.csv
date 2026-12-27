@@ -1,0 +1,23 @@
+Order_ID,category_column,numeric_column,Quantity,Discount_Percent
+101,Electronics,450.0,1,10
+102,Clothing,120.5,2,15
+103,Home & Kitchen,310.0,1,5
+104,Electronics,890.0,2,20
+105,Books,45.0,3,0
+106,Clothing,150.0,2,10
+107,Home & Kitchen,,1,5
+108,,210.0,1,10
+109,Electronics,620.0,1,15
+110,Books,35.0,2,0
+111,Clothing,180.0,3,10
+112,Home & Kitchen,290.0,1,5
+113,Electronics,5000.0,1,25
+114,Books,55.0,4,0
+115,,140.0,2,10
+116,Clothing,,2,15
+117,Home & Kitchen,340.0,1,5
+118,Electronics,710.0,1,20
+119,Books,60.0,3,0
+120,Clothing,165.0,2,10
+105,Books,45.0,3,0
+112,Home & Kitchen,290.0,1,5
